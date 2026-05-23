@@ -10,7 +10,7 @@
 
 ## Enter the Evidence Board
 
-**[Click here to open the interactive Corkboard →](https://zombie760.github.io/the-shield/corkboard/)**
+**[Click here to open the interactive Corkboard →](https://zombie760.github.io/the-shield)**
 
 25+ named persons. 15+ institutions. 30+ filed documents. Drag the board. Pull a thread. Click any pin to see the primary-source citation, archive location, and manuscript chapter cross-reference. Every pin is a filed document.
 
